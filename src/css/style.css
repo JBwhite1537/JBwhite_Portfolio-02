@@ -2291,3 +2291,15 @@ body.show-intro:not(.intro-animated) .intro .typewriter,
 body.show-intro:not(.intro-animated) .intro .home-btn {
   opacity: 0;
 }
+
+.skill-card .skill-tag {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0;
+  padding: 5px 14px;
+  color: var(--accent-cyan);
+}
+
+.skill-card .skill-tag-gold {
+  color: var(--accent-gold);
+}
